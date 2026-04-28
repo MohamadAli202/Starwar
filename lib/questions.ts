@@ -1,6 +1,7 @@
 import type { Question } from "./types";
 
-const API_URL = "https://opentdb.com/api.php?amount=10&type=multiple";
+const API_URL =
+  "https://opentdb.com/api.php?amount=10&category=17&difficulty=medium&type=multiple";
 
 type OpenTdbItem = {
   category: string;
